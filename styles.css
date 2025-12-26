@@ -2,10 +2,12 @@
     font-family: odin;
     src: url("Norse-Bold.otf");
 }
+*{
+    margin:0;
+    padding:0;
+}
 body{
     display: flex;
-    margin: 0;
-    padding: 0;
 }
 .bg{
     position: relative;
@@ -28,16 +30,31 @@ h1{
     align-self: center;
     font-size: 72px;
 }
-h4,a{
+h5,a{
     color: white;
     font-family:Arial, Helvetica, sans-serif;
     font-weight: 100;
     font-size: 14px;
 }
-h4{
+h5{
     position: absolute;
-    bottom: 0;
+    bottom: 12px;
     width: 100%;
     text-align: center;
 }
-
+.form-area{
+    display: flex;
+    flex-direction: column;
+}
+.intro{
+    background-color: rgb(240,240,240);
+    padding: 10% 20% 48px 36px;
+    display: flex;
+    flex-direction: column;
+    gap:20px;
+}
+h3, legend{
+font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+}
