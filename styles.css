@@ -1,0 +1,43 @@
+@font-face{
+    font-family: odin;
+    src: url("Norse-Bold.otf");
+}
+body{
+    display: flex;
+    margin: 0;
+    padding: 0;
+}
+.bg{
+    position: relative;
+}
+.bg-img{
+    height:100vh;
+}
+.logo{
+    position: absolute;
+    display: flex;
+    height:15%;
+    width:100%;
+    justify-content: center;
+    background-color: rgba(0,0,0,.3);
+    top:25%;
+}
+h1{
+    font-family: odin,"Segoe UI",'Times New Roman', Times, serif;
+    color: white;
+    align-self: center;
+    font-size: 72px;
+}
+h4,a{
+    color: white;
+    font-family:Arial, Helvetica, sans-serif;
+    font-weight: 100;
+    font-size: 14px;
+}
+h4{
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    text-align: center;
+}
+
