@@ -31,7 +31,7 @@
         </h3>
         <h3>You <em>know</em> you want to.</h3>
       </div>
-      <form>
+      <form method="post">
         <fieldset class="input">
           <legend>Let's do this!</legend>
           <div class="inputcol">
@@ -40,15 +40,26 @@
             <label for="email">EMAIL</label>
             <input type="email" id="email" />
             <label for="password">PASSWORD</label>
-            <input type="password" id="password" />
+            <input
+              type="password"
+              id="password"
+              minlength="8"
+              required
+              placeholder="8 character minimum"
+            />
           </div>
           <div class="inputcol">
             <label for="lname">LAST NAME</label>
             <input type="text" id="lname" />
             <label for="phone">PHONE NUMBER</label>
-            <input type="tel" id="phone" />
+            <input
+              type="tel"
+              id="phone"
+              placeholder="in the form xxx-xxx-xxxx"
+              pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}"
+            />
             <label for="confirm">CONFIRM PASSWORD</label>
-            <input type="password" id="confirm" />
+            <input type="password" id="confirm" required minlength="8" />
           </div>
         </fieldset>
         <fieldset class="submission">
