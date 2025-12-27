@@ -50,6 +50,8 @@ h5 {
 .intro {
   padding: 10% 20% 48px 36px;
   gap: 20px;
+  display: flex;
+  flex-direction: column;
 }
 h3,
 legend {
@@ -73,8 +75,6 @@ fieldset {
 .submission,
 .intro {
   background-color: rgb(240, 240, 240);
-  display: flex;
-  flex-direction: column;
 }
 legend{
     padding: 24px 0 12px;
@@ -92,4 +92,31 @@ input{
     font-size: 18px;
     border: #E5E7EB solid 1px;
     border-radius: 4px;
+}
+form{
+    display: flex;
+    flex-direction: column;
+    height:100%;
+}
+.submission{
+    flex:1;
+    padding: 24px 48px;
+}
+button{
+    background-color: #596D48;
+    color:white;
+    padding: 8px 32px;
+    border-radius: 8px;
+    border: none;
+    font-weight: bold;
+    margin-bottom: 24px;
+}
+h4{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+}
+.submission a{
+    font-weight: bold;
+    color:#596D48;
 }
